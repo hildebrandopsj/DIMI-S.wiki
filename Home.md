@@ -9,6 +9,12 @@ $$\left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \
 ```math
 \sqrt{3}
 ```
+Inline math: $a+b$
+
+Display math:
+$$
+a + b
+$$
 
 | Primeiro cabeçalho  |  Segundo cabeçalho  |
 | ------------------- | ------------------- |
