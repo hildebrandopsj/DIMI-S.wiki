@@ -1,0 +1,3 @@
+Seja bem vindo ao manual teórico do software DIMI-S!
+
+Atualmente o manual está em construção...
