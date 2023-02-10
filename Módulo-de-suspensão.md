@@ -1,9 +1,11 @@
 Este módulo é independente do restante do programa, desta forma a consideração e uso do resultado da armadura de suspensão deve ser realizada manualmente pelo usuário. 
 
 ## Dados de Entrada  
-Altura da viga apoiada ( $h_1$ )   
-Altura da viga que serve de apoio ( $h_2$ )  
-Força necessária à ser suspendida ( $F_{sd}$ )  
+Para a utilização deste módulo, o usuário deverá preencher os seguintes campos:  
+
+$h_1$ = Altura da viga apoiada   
+$h_2$ = Altura da viga que serve de apoio   
+$F_{sd}$ = Força necessária à ser suspendida   
 
 ## Armadura de suspensão
 $$
