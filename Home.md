@@ -4,8 +4,8 @@ Atualmente o manual está em construção, algumas páginas podem estar incomple
 
 ## Materiais
 [Módulo de Materiais](https://github.com/hildebrandopsj/DIMI-S/wiki/M%C3%B3dulo-de-Materiais)
-## Geometria
-[Módulo de Geometria](https://github.com/hildebrandopsj/DIMI-S/wiki/M%C3%B3dulo-de-Geometria) 
+## Seções
+[Módulo de Seções](https://github.com/hildebrandopsj/DIMI-S/wiki/M%C3%B3dulo-de-Se%C3%A7%C3%B5es)
 ## Estado Limite Último
 [Módulo de Flexão](https://github.com/hildebrandopsj/DIMI-S/wiki/M%C3%B3dulo-de-Flex%C3%A3o)    
 [Módulo de Cortante](https://github.com/hildebrandopsj/DIMI-S/wiki/M%C3%B3dulo-de-Cortante)  
