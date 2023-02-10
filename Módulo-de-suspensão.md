@@ -1,3 +1,5 @@
+Este módulo é independente do restante do programa, desta forma a consideração e uso do resultado da armadura de suspensão deve ser realizada manualmente pelo usuário. 
+
 ## Armadura de suspensão
 $$
 R_{tt} = R_{apoio} \times \frac{h_1}{h_2}
