@@ -1,5 +1,5 @@
 ## Dados de Entrada  
-Para a utilização deste módulo, o usuário deverá preencher os seguintes campos:  
+Para a utilização deste módulo o usuário deverá preencher os seguintes campos:  
 
 $V_{sd}$ = Força cortante de cálculo  
 $N_{cp}$ = Força normal de cálculo, valores positivos indicam compressão  
