@@ -1,7 +1,7 @@
 Este módulo é independente do restante do programa, desta forma a consideração e uso do resultado da armadura de suspensão deve ser realizada manualmente pelo usuário. 
 
 ## Dados de Entrada  
-Para a utilização deste módulo, o usuário deverá preencher os seguintes campos:  
+Para a utilização deste módulo o usuário deverá preencher os seguintes campos:  
 
 $h_1$ = Altura da viga apoiada   
 $h_2$ = Altura da viga que serve de apoio   
