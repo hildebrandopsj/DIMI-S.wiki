@@ -2,7 +2,6 @@ Seja bem vindo ao manual teórico do software DIMI-S!
 
 Atualmente o manual está em construção, algumas páginas podem estar incompletas...
 
-# Manual Teórico
 ## Materiais
 [Módulo de Materiais](https://github.com/hildebrandopsj/DIMI-S/wiki/M%C3%B3dulo-de-Materiais)
 ## Geometria
