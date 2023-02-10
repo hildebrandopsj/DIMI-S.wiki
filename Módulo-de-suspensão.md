@@ -1,13 +1,18 @@
 Este módulo é independente do restante do programa, desta forma a consideração e uso do resultado da armadura de suspensão deve ser realizada manualmente pelo usuário. 
 
+## Dados de Entrada  
+Altura da viga apoiada ( $h_1$ )   
+Altura da viga que serve de apoio ( $h_2$ )  
+Força necessária à ser suspendida ( $F_{sd}$ )  
+
 ## Armadura de suspensão
 $$
-R_{tt} = R_{apoio} \times \frac{h_1}{h_2}
+R_{tt} = F_{sd} \times \frac{h_1}{h_2}
 $$
 
 Sendo:
 
-- $R_{apoio}$ = Reação da viga suportada
+- $F_{sd}$ = Reação da viga suportada
 - $h_1$ = Altura da viga suportada
 - $h_2$ = Altura da viga de suporte
 
