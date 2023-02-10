@@ -1,4 +1,14 @@
-# Propriedades do Concreto
+## Dados de Entrada  
+Para a utilização deste módulo o usuário deverá preencher os seguintes campos:  
+
+$\gamma_s$ =  
+$\gamma_c$ =  
+$f_{ck}$ =  
+$\alpha_e$ =  
+$f_{yk}$ =  
+$f_{ywk}$ =  
+
+## Propriedades do Concreto
 Resistência à compressão de projeto
 $$f_{cd} = \frac{f_{ck}}{\gamma_c}$$
 Fator de eficiência
