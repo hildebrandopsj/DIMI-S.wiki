@@ -59,7 +59,7 @@ k = 1-\sqrt{\frac{200}{d}} ,\text{com d expresso em mm e k não superior a 2}
 $$
 
 $$
-\sigma_{cp} = \frac{N_{sd}}{A_c}\le 0,20 \times f_{cd} \text{, compressão com sinal positivo}
+\sigma_{cp} = \frac{N_{cp}}{A_c}\le 0,20 \times f_{cd} \text{, compressão com sinal positivo}
 $$ 
 
 Caso o valor de $V_{Rd,c}$ seja inferior a seguinte equação:
