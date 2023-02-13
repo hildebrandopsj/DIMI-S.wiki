@@ -3,11 +3,11 @@ Para a utilização deste módulo o usuário deverá preencher os seguintes camp
 
 $V_{sd}$ = Força cortante de cálculo  
 $N_{cp}$ = Força normal de cálculo, valores positivos indicam compressão  
-Modelo de cálculo = Seletor do módelo de cálculo 1 ou 2 conforme NBR 6118:2014  
+**Modelo de cálculo** = Seletor do módelo de cálculo 1 ou 2 conforme NBR 6118:2014  
 $\theta$ = Ângulo de inclinação das bielas, caso o modelo de cálculo adotado seja igual a 1, o valor presente neste campo é desconsiderado e o programa assuma 45°. Para o modelo 2 é possível selecionar valores entre 30° e 45°.  
 $\alpha$ = Ângulo de inclinação dos estribos, limitado a valores entre 45°e 90°  
-Considerar Vc? =  Caso a usuário selecione a opção não, o programa irá desconsiderar o cálculo de Vc  
-Tipo de armadura transversal = Quando o usuário selecionar a opção de Tipo de elemento como Lajes no módulo de seções, duas opções ficam disponíveis: estribos; conectores. Quando a opção selecionada no módulo de seções for Viga, apenas a opção de estribos ficará disponível.  
+**Considerar Vc?** =  Caso a usuário selecione a opção não, o programa irá desconsiderar o cálculo de Vc  
+**Tipo de armadura transversal** = Quando o usuário selecionar a opção de Tipo de elemento como Lajes no módulo de seções, duas opções ficam disponíveis: estribos; conectores. Quando a opção selecionada no módulo de seções for Viga, apenas a opção de estribos ficará disponível.  
 
 ## Dispensa da armadura transversal
 A dispensa da armadura transversal somente será calculada caso o tipo de elemento escolhido no módulo de Seções seja definido como **Laje**.
